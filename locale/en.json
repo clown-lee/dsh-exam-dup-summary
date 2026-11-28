@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Exam duplicate-question summary",
+    "description": "Merges repeated multiple-choice questions from several exam .docx files into an existing summary document: matches items by stem similarity, appends per-set records, inserts new shared items, and refreshes cloze set lists.",
+    "detail": "docs/DETAIL.md"
+  },
+  "tool": {
+    "title": "Merge duplicate exam questions"
+  }
+}

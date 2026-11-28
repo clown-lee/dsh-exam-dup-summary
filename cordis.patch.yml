@@ -1,0 +1,5 @@
+# dsh-exam-dup-summary bundle patch：把 host 插件行插入 profile 的插件清单。
+# 用 plugin_manager install_bundle 安装；不要再次在 profile patch 里 insert 同一 id。
+- insert:
+    - id: dsh-exam-dup-summary
+      name: 'dsh-exam-dup-summary'

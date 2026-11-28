@@ -1,0 +1,35 @@
+{
+  "name": "dsh-exam-dup-summary",
+  "version": "1.0.0",
+  "description": "把多套英语试卷中的重复题并入既有《重复题目汇总》Word：按题干相似度自动匹配、追加套次记录、把多卷共有但汇总缺失的题作为新条目插入，并更新完形短文套次。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "exam",
+    "docx",
+    "duplicate-questions",
+    "english-test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
